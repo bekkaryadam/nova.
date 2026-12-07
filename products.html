@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRODUCTS | NOVA FASHION</title>
+    <meta name="description" content="Browse every NOVA FASHION piece: men, women, accessories and unisex streetwear.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body data-page="products">
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement">
+        FREE SHIPPING ON ORDERS OVER 1000 DH
+    </div>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">NOVA<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#home">HOME</a></li>
+                <li><a href="products.html" class="active">SHOP</a></li>
+                <li><a href="products.html?category=Men">MEN</a></li>
+                <li><a href="products.html?category=Women">WOMEN</a></li>
+                <li><a href="index.html#about">ABOUT</a></li>
+                <li><a href="dashboard.html">DASHBOARD</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="searchToggle" class="icon-btn" aria-label="Search">⌕</button>
+                <button id="cartBtn" class="cart-btn">
+                    BAG (<span id="cartCount">0</span>)
+                </button>
+                <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SEARCH (open by default on this page) -->
+    <div class="search-box active" id="searchBox">
+        <input type="text" id="searchInput" placeholder="Search products by name..." aria-label="Search products">
+    </div>
+
+    <!-- PAGE HEADER -->
+    <section class="page-hero">
+        <p class="breadcrumb"><a href="index.html">HOME</a> / <span>PRODUCTS</span></p>
+        <p class="small-title">THE NOVA SELECTION</p>
+        <h1 id="pageTitle">ALL PRODUCTS</h1>
+        <p class="page-subtitle" id="pageSubtitle"></p>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="shop-section products-page" id="shop">
+        <div class="shop-controls">
+            <div class="filter-buttons" id="filterButtons"></div>
+
+            <select id="sortSelect" aria-label="Sort products">
+                <option value="default">Sort by</option>
+                <option value="name-asc">Name: A to Z</option>
+                <option value="name-desc">Name: Z to A</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+            </select>
+        </div>
+
+        <p class="product-total result-bar" id="productTotal"></p>
+
+        <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-top">
+            <div>
+                <a href="index.html" class="logo footer-logo">NOVA<span>.</span></a>
+                <p>WEAR YOUR OWN RULES.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html#home">HOME</a>
+                <a href="products.html">SHOP</a>
+                <a href="index.html#about">ABOUT</a>
+                <a href="mailto:contact@novafashion.com">CONTACT</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 NOVA FASHION. ALL RIGHTS RESERVED.</p>
+            <p>MADE FOR THE STREETS.</p>
+        </div>
+    </footer>
+
+    <!-- CART SIDEBAR -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-panel" id="cartPanel" aria-label="Shopping bag">
+        <div class="cart-header">
+            <h2>YOUR BAG</h2>
+            <button id="closeCart" aria-label="Close cart">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your bag is empty.</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>SUBTOTAL</span>
+                <strong id="cartTotal">0 DH</strong>
+            </div>
+            <button id="checkoutBtn" class="checkout-btn">CHECKOUT ↗</button>
+            <p class="cart-note" id="cartNote">Shipping calculated at checkout.</p>
+        </div>
+    </aside>
+
+    <script src="products-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA FASHION | Streetwear</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body data-page="home">
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement">
+        FREE SHIPPING ON ORDERS OVER 1000 DH
+    </div>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">NOVA<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">HOME</a></li>
+                <li><a href="products.html">SHOP</a></li>
+                <li><a href="products.html?category=Men">MEN</a></li>
+                <li><a href="products.html?category=Women">WOMEN</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="dashboard.html">DASHBOARD</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="searchToggle" class="icon-btn" aria-label="Search">⌕</button>
+                <button id="cartBtn" class="cart-btn">
+                    BAG (<span id="cartCount">0</span>)
+                </button>
+                <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SEARCH -->
+    <div class="search-box" id="searchBox">
+        <input type="text" id="searchInput" placeholder="Search products...">
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-subtitle">NEW COLLECTION 2026</p>
+            <h1>WEAR YOUR<br>OWN <span>RULES.</span></h1>
+            <p class="hero-description">
+                Streetwear is not just fashion. It's an attitude.
+            </p>
+            <a href="#shop" class="main-btn">SHOP COLLECTION ↗</a>
+        </div>
+
+        <div class="hero-bottom">
+            <span>AUTHENTIC STREET CULTURE</span>
+            <span>EST. 2026 — MOROCCO</span>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories">
+        <div class="section-heading">
+            <div>
+                <p class="small-title">EXPLORE NOVA</p>
+                <h2>SHOP BY CATEGORY</h2>
+            </div>
+        </div>
+
+        <div class="category-grid">
+            <a href="#shop" class="category-card" data-category="Men">
+                <img src="images/products/male/thumbs/black-jean-jacket.jpg" alt="Men streetwear" style="object-position:center 20%" loading="lazy">
+                <div class="category-overlay">
+                    <h3>MEN</h3>
+                    <span>EXPLORE ↗</span>
+                </div>
+            </a>
+
+            <a href="#shop" class="category-card" data-category="Women">
+                <img src="images/products/female/thumbs/fur-jacket.jpg" alt="Women fashion" style="object-position:center 25%" loading="lazy">
+                <div class="category-overlay">
+                    <h3>WOMEN</h3>
+                    <span>EXPLORE ↗</span>
+                </div>
+            </a>
+
+            <a href="#shop" class="category-card" data-category="Accessories">
+                <img src="images/products/accessories/thumbs/head-scarf.jpg" alt="Accessories" style="object-position:center 20%" loading="lazy">
+                <div class="category-overlay">
+                    <h3>ACCESSORIES</h3>
+                    <span>EXPLORE ↗</span>
+                </div>
+            </a>
+
+            <a href="#shop" class="category-card" data-category="Unisex">
+                <img src="images/products/unisex/thumbs/white-sweater.jpg" alt="Unisex essentials" style="object-position:center 30%" loading="lazy">
+                <div class="category-overlay">
+                    <h3>UNISEX</h3>
+                    <span>EXPLORE ↗</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="shop-section" id="shop">
+        <div class="section-heading">
+            <div>
+                <p class="small-title">THE NOVA SELECTION</p>
+                <h2>NEW ARRIVALS</h2>
+            </div>
+            <span class="product-total" id="productTotal"></span>
+        </div>
+
+        <div class="shop-controls">
+            <div class="filter-buttons" id="filterButtons"></div>
+
+            <select id="sortSelect" aria-label="Sort products">
+                <option value="default">Sort by</option>
+                <option value="name-asc">Name: A to Z</option>
+                <option value="name-desc">Name: Z to A</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+            </select>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+
+        <div class="shop-more">
+            <a href="products.html" class="main-btn dark-btn" id="viewAllLink">VIEW ALL PRODUCTS ↗</a>
+        </div>
+    </section>
+
+    <!-- BANNER -->
+    <section class="promo-banner">
+        <div>
+            <p>NOT MADE TO FIT IN.</p>
+            <h2>STAND OUT.<br>BE DIFFERENT.</h2>
+            <a href="products.html" class="main-btn white-btn">DISCOVER MORE ↗</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+        <div class="about-text">
+            <p class="small-title">OUR IDENTITY</p>
+            <h2>MORE THAN<br>JUST CLOTHING.</h2>
+            <p>
+                NOVA FASHION is a streetwear brand created for people
+                who express themselves through style. We believe in
+                confidence, simplicity and individuality.
+            </p>
+            <a href="products.html" class="text-link">DISCOVER NOVA ↗</a>
+        </div>
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900" alt="NOVA streetwear style">
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <p class="small-title">STAY IN THE LOOP</p>
+        <h2>GET THE NOVA NEWS.</h2>
+        <p>New drops, exclusive offers and streetwear updates.</p>
+
+        <form id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+            <button type="submit">SUBSCRIBE ↗</button>
+        </form>
+        <p id="newsletterMessage"></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-top">
+            <div>
+                <a href="index.html" class="logo footer-logo">NOVA<span>.</span></a>
+                <p>WEAR YOUR OWN RULES.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">HOME</a>
+                <a href="products.html">SHOP</a>
+                <a href="#about">ABOUT</a>
+                <a href="mailto:contact@novafashion.com">CONTACT</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 NOVA FASHION. ALL RIGHTS RESERVED.</p>
+            <p>MADE FOR THE STREETS.</p>
+        </div>
+    </footer>
+
+    <!-- CART SIDEBAR -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-panel" id="cartPanel" aria-label="Shopping bag">
+        <div class="cart-header">
+            <h2>YOUR BAG</h2>
+            <button id="closeCart" aria-label="Close cart">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your bag is empty.</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>SUBTOTAL</span>
+                <strong id="cartTotal">0 DH</strong>
+            </div>
+            <button id="checkoutBtn" class="checkout-btn">CHECKOUT ↗</button>
+            <p class="cart-note" id="cartNote">Shipping calculated at checkout.</p>
+        </div>
+    </aside>
+
+    <script src="products-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
